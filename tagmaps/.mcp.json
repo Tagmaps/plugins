@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tagmaps": {
+      "type": "http",
+      "url": "https://mcp.tagmaps.io/mcp"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "tagmaps": {
+      "type": "streamable-http",
+      "url": "https://mcp.tagmaps.io/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.tagmaps.io/oauth/authorize",
+            "tokenUrl": "https://mcp.tagmaps.io/oauth/token",
+            "registrationUrl": "https://mcp.tagmaps.io/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

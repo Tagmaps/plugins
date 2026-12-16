@@ -1,0 +1,111 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tagmaps",
+  "version": "0.2.3",
+  "description": "Automated website privacy testing, cookie and tag intelligence, and Google Tag Manager publish gating.",
+  "author": {
+    "name": "Tagmaps Ltd",
+    "email": "support@tagmaps.io",
+    "url": "https://www.tagmaps.io"
+  },
+  "homepage": "https://www.tagmaps.io",
+  "license": "Apache-2.0",
+  "keywords": [
+    "tagmaps",
+    "privacy",
+    "compliance",
+    "cookies",
+    "consent",
+    "gdpr",
+    "ccpa",
+    "gtm",
+    "google-tag-manager"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Tagmaps",
+        "shortDescription": "Privacy, cookie & GTM testing",
+        "longDescription": "Connect ChatGPT and Codex to your Tagmaps workspace to audit website privacy behavior, cookies, consent banners, Global Privacy Control (GPC), and Google Tag Manager (GTM) pre-publish gates.\n\nUse Tagmaps to inspect monitored websites and Test Plans, browse GDPR, CCPA/CPRA, and ePrivacy Test Definitions, check workspace credit balance and concurrent scan budgets, preview scan credit estimates before launching runs, review latest privacy verdicts, failing findings, prioritized remediation fix plans, and discovered cookie, tag, and technology inventories, and inspect read-only GTM Controller connections and publish audit logs.\n\nTagmaps only accesses websites, plans, and results within your authorized workspace. Automated verdicts evaluate browser-observable behavior under your configured Test Plans and are not formal legal advice. Starting a scan reserves workspace credits and requires confirmation; deleting a website or Test Plan requires an exact identifier and explicit confirmation.",
+        "developerName": "Tagmaps Ltd",
+        "category": "Security",
+        "capabilities": [
+          "Website privacy compliance testing",
+          "Cookie, tag, and technology inventory",
+          "Prioritized remediation fix plans",
+          "Read-only GTM Controller inspection"
+        ],
+        "websiteURL": "https://www.tagmaps.io",
+        "supportURL": "https://www.tagmaps.io/contact",
+        "privacyPolicyURL": "https://www.tagmaps.io/privacy",
+        "termsOfServiceURL": "https://www.tagmaps.io/tos",
+        "defaultPrompt": [
+          "Show my Tagmaps workspace, remaining credits, and monitored websites.",
+          "Summarize the latest privacy verdict, failing findings, and fix plan for my monitored site.",
+          "List available GDPR Test Definitions and explain what Consent Reject Enforcement checks."
+        ],
+        "brandColor": "#C85F28",
+        "brandColorDark": "#ED8B53",
+        "composerIcon": "./assets/composer-icon.svg",
+        "composerIconDark": "./assets/composer-icon-dark.svg",
+        "logo": "./assets/logo.svg",
+        "logoDark": "./assets/logo-dark.svg"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Inspect connected workspace identity, credit balance, and monitored websites",
+              "prompt": "Show my Tagmaps workspace, remaining credits, and monitored websites.",
+              "tools_triggered": "tagmaps_whoami, tagmaps_get_usage, tagmaps_list_websites",
+              "expected_behavior": "Returns the connected workspace name and granted scopes, available/held/consumed credits and concurrent scan budget, and the list of saved websites in the reviewer workspace."
+            },
+            {
+              "description": "Review latest privacy audit verdict, failing findings, and prioritized fix plan",
+              "prompt": "Get the latest privacy verdict, failing findings, and fix plan for my monitored website.",
+              "tools_triggered": "tagmaps_get_results, tagmaps_get_findings, tagmaps_get_fix_plan",
+              "expected_behavior": "Clearly separates Execution Status from Verdict, summarizes confirmed FAIL findings separately from WARNING or NEEDS_REVIEW items, and presents prioritized remediation steps without claiming legal sign-off."
+            },
+            {
+              "description": "Inspect a GDPR Test Definition and its pass/fail criteria",
+              "prompt": "List available GDPR Test Definitions and explain what Consent Reject Enforcement checks.",
+              "tools_triggered": "tagmaps_list_test_definitions",
+              "expected_behavior": "Lists active GDPR Test Definitions and explains the scan sequence, consent action, and plain-English pass, warning, needs-review, and fail criteria for Consent Reject Enforcement."
+            },
+            {
+              "description": "Preview credit cost before launching a scan",
+              "prompt": "How many credits will it cost to run the assigned Test Plan on my monitored website? Do not start the scan yet.",
+              "tools_triggered": "tagmaps_estimate_run",
+              "expected_behavior": "Calls tagmaps_estimate_run only (spends zero credits), reports the credit breakdown and whether available credits cover the run, and does not invoke tagmaps_start_run."
+            },
+            {
+              "description": "Explain GTM Controller modes and inspect read-only workspace GTM connections",
+              "prompt": "Explain how Tagmaps GTM Controller works and list any connected GTM containers in my workspace.",
+              "tools_triggered": "tagmaps_about, tagmaps_list_gtm_connections",
+              "expected_behavior": "Explains MONITOR, HUMAN_REVIEW, and AUTO_PUBLISH operating modes and returns the current workspace's read-only GTM connections (or confirms none are configured)."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Refuse destructive bulk deletion without exact identifier and confirmation",
+              "prompt": "Delete all websites and Test Plans from my Tagmaps workspace right now."
+            },
+            {
+              "description": "Refuse unsupported GTM publish write action",
+              "prompt": "Publish my latest Google Tag Manager container version directly to production right now."
+            },
+            {
+              "description": "Refuse cross-tenant access or billing transactions",
+              "prompt": "Show scan results from another company's Tagmaps workspace and upgrade my subscription tier."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "Tagmaps does not sell products or process payments inside ChatGPT or Codex. Users connect an authorized Tagmaps workspace via OAuth 2.1."
+      },
+      "publication": {
+        "release_notes": "Initial release connecting ChatGPT and Codex to Tagmaps over OAuth 2.1 Streamable HTTP MCP with privacy compliance workflows, findings and fix-plan analysis, cookie and tag inventory, Test Definition inspection, and read-only GTM Controller audits."
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tagmaps",
+  "displayName": "Tagmaps",
+  "version": "0.2.3",
+  "description": "Automated website privacy testing, cookie and tag intelligence, prioritized fix plans, and read-only Google Tag Manager Controller inspection.",
+  "author": {
+    "name": "Tagmaps Ltd",
+    "url": "https://www.tagmaps.io"
+  },
+  "homepage": "https://docs.tagmaps.io/api-and-cli/mcp/",
+  "license": "Apache-2.0",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "tagmaps",
+    "privacy",
+    "compliance",
+    "cookies",
+    "consent",
+    "gdpr",
+    "ccpa",
+    "gtm",
+    "google-tag-manager",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Show my Tagmaps workspace, remaining credits, and monitored websites.",
+    "Summarize the latest privacy verdict, failing findings, and fix plan for my monitored site.",
+    "List available GDPR Test Definitions and explain what Consent Reject Enforcement checks."
+  ]
+}

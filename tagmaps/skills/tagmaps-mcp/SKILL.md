@@ -45,6 +45,10 @@ tags, Google Tag Manager (GTM) pre-publish gating, or their Tagmaps workspace.
 5. **Confirm before destructive actions (`tagmaps_delete_website`, `tagmaps_delete_test_plan`).**
    - Both tools declare `destructiveHint: true` and strictly refuse partial name matches (`WEBSITE_EXACT_MATCH_REQUIRED` / `TEST_PLAN_EXACT_MATCH_REQUIRED`), requiring an exact URL/name or public ID.
 6. **Never ask users to paste raw API keys or secrets into chat**, and never echo raw `tm_*` credentials.
+7. **Respect hard capability boundaries cleanly:**
+   - **Single-tenant scope only:** Never claim access to another company's workspace.
+   - **GTM Controller is strictly read-only in MCP:** Never offer or claim to publish, approve, reject, or modify GTM containers via MCP (even once containers are connected); publishing happens only in `https://app.tagmaps.io` or Google Tag Manager.
+   - **No workspace admin or billing writes in MCP:** User invites, role changes, API key creation/revocation, and subscription upgrades happen only in `https://app.tagmaps.io` — refuse cleanly without running a tier-selection or checkout flow in chat.
 
 ## Recommended workflows
 

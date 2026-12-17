@@ -104,7 +104,7 @@
         "commerce_description": "Tagmaps does not sell products or process payments inside ChatGPT or Codex. Users connect an authorized Tagmaps workspace via OAuth 2.1."
       },
       "publication": {
-        "release_notes": "Initial release connecting ChatGPT and Codex to Tagmaps over OAuth 2.1 Streamable HTTP MCP with privacy compliance workflows, findings and fix-plan analysis, cookie and tag inventory, Test Definition inspection, and read-only GTM Controller audits."
+        "release_notes": "Connects ChatGPT and Codex to Tagmaps over OAuth 2.1 Streamable HTTP MCP for automated website privacy testing, findings and remediation fix-plan analysis, cookie and technology inventory, Test Definition inspection, and read-only GTM Controller audits."
       }
     }
   }

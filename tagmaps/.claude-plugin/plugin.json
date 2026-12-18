@@ -1,7 +1,7 @@
 {
   "name": "tagmaps",
   "displayName": "Tagmaps",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Privacy compliance testing, tag and cookie intelligence, and GTM Controller workflows for Tagmaps.",
   "author": {
     "name": "Tagmaps Ltd",

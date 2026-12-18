@@ -26,8 +26,8 @@ Connect Claude to your **Tagmaps** workspace for automated website privacy testi
 
 ## Documentation & Support
 
-- **MCP Documentation:** https://docs.tagmaps.io/api-and-cli/mcp/
-- **Homepage:** https://www.tagmaps.io
-- **Privacy Policy:** https://www.tagmaps.io/privacy
-- **Terms of Service:** https://www.tagmaps.io/tos
-- **Support:** https://www.tagmaps.io/contact
+- **MCP Documentation:** [docs.tagmaps.io/api-and-cli/mcp](https://docs.tagmaps.io/api-and-cli/mcp/)
+- **Homepage:** [www.tagmaps.io](https://www.tagmaps.io)
+- **Privacy Policy:** [www.tagmaps.io/privacy](https://www.tagmaps.io/privacy)
+- **Terms of Service:** [www.tagmaps.io/tos](https://www.tagmaps.io/tos)
+- **Support:** [www.tagmaps.io/contact](https://www.tagmaps.io/contact)

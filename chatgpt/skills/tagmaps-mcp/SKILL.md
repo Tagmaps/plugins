@@ -23,7 +23,7 @@ tags, Google Tag Manager (GTM) pre-publish gating, or their Tagmaps workspace.
   - Authenticated workspace + docs: `https://mcp.tagmaps.io/mcp` (OAuth 2.1 browser sign-in with PKCE; sign in or create a Tagmaps account during authorization).
   - Public zero-auth product knowledge & docs only: `https://mcp.tagmaps.io/mcp/public`.
 - **Local stdio MCP (`@tagmaps/mcp`):**
-  - Run via `npx -y @tagmaps/mcp`. Automatically reuses local OAuth or API-key profiles saved by `tagmaps auth login` in `~/.config/tagmaps/config.json`, or `TAGMAPS_API_KEY`.
+  - Run via `npx -y @tagmaps/mcp` (see `https://docs.tagmaps.io/api-and-cli/mcp/` for local authentication setup).
 
 ## Golden rules for agents
 

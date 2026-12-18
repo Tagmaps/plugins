@@ -1,0 +1,25 @@
+{
+  "name": "tagmaps",
+  "displayName": "Tagmaps",
+  "version": "0.2.3",
+  "description": "Automated website privacy testing, cookie and technology inventories, prioritized fix plans, and read-only GTM Controller audits.",
+  "author": {
+    "name": "Tagmaps Ltd",
+    "url": "https://www.tagmaps.io"
+  },
+  "homepage": "https://docs.tagmaps.io/api-and-cli/mcp/",
+  "privacyPolicyUrl": "https://www.tagmaps.io/privacy",
+  "license": "Apache-2.0",
+  "keywords": [
+    "tagmaps",
+    "privacy",
+    "compliance",
+    "cookies",
+    "consent",
+    "gdpr",
+    "ccpa",
+    "gtm",
+    "google-tag-manager",
+    "mcp"
+  ]
+}

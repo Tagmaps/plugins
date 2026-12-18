@@ -7,8 +7,12 @@
     "name": "Tagmaps Ltd",
     "url": "https://www.tagmaps.io"
   },
-  "homepage": "https://docs.tagmaps.io/api-and-cli/mcp/",
+  "homepage": "https://www.tagmaps.io",
+  "repository": "https://github.com/Tagmaps/plugins",
+  "documentationUrl": "https://docs.tagmaps.io/api-and-cli/mcp/",
   "privacyPolicyUrl": "https://www.tagmaps.io/privacy",
+  "termsOfServiceUrl": "https://www.tagmaps.io/tos",
+  "supportUrl": "https://www.tagmaps.io/contact",
   "license": "Apache-2.0",
   "keywords": [
     "tagmaps",

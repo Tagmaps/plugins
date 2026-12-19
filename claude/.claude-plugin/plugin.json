@@ -1,7 +1,7 @@
 {
   "name": "tagmaps",
   "displayName": "Tagmaps",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Automated website privacy testing, cookie and technology inventories, prioritized fix plans, and read-only GTM Controller audits.",
   "author": {
     "name": "Tagmaps Ltd",

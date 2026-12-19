@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tagmaps",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Automated website privacy testing, cookie and tag intelligence, and Google Tag Manager publish gating.",
   "author": {
     "name": "Tagmaps Ltd",

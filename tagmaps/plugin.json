@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tagmaps",
   "displayName": "Tagmaps",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Automated website privacy testing, cookie and tag intelligence, prioritized fix plans, and read-only Google Tag Manager Controller inspection.",
   "author": {
     "name": "Tagmaps Ltd",

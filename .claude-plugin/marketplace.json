@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Official Tagmaps plugins for privacy compliance testing, cookie and tag intelligence, and GTM Controller workflows.",
-    "version": "0.2.4"
+    "version": "0.2.5"
   },
   "plugins": [
     {
       "name": "tagmaps",
       "source": "./tagmaps",
       "description": "Privacy compliance testing, tag and cookie intelligence, and GTM Controller workflows via the hosted Tagmaps MCP server and CLI.",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "author": {
         "name": "Tagmaps Ltd",
         "url": "https://www.tagmaps.io"

@@ -1,6 +1,6 @@
 # Tagmaps AI Platform Plugins
 
-Official plugins and marketplace manifests for connecting AI assistants and coding agents to **Tagmaps** (`https://mcp.tagmaps.io/mcp`) for automated website privacy compliance testing, cookie and third-party tag discovery, prioritized fix plans, and read-only Google Tag Manager (GTM) Controller inspection.
+Scan websites for cookies, third-party tracking tags, and consent banner violations (GDPR, UK PECR, ePrivacy, CCPA/CPRA, and Global Privacy Control), get prioritized fix plans, and audit Google Tag Manager (GTM) changes directly from your AI assistant or coding agent using **Tagmaps** (`https://mcp.tagmaps.io/mcp`).
 
 ## Hosted MCP Endpoints
 
@@ -54,18 +54,19 @@ For local stdio / API-key usage, install the npm packages:
 
 | Path | Target Platforms |
 |---|---|
-| `tagmaps/` | **Claude** (Chat, Cowork, Claude Code Plugin Bundle) and **Google Antigravity** (`plugin.json`, `mcp_config.json`, `.claude-plugin/plugin.json`, `.mcp.json`, `rules/AGENTS.md`, `skills/`, `assets/logo.svg`) |
+| `claude/` | **Claude Directory** hosted remote plugin bundle (`.claude-plugin/plugin.json`, `.mcp.json`, `skills/tagmaps-mcp/`, `README.md`) |
+| `tagmaps/` | **Claude Code** and **Google Antigravity** (`plugin.json`, `mcp_config.json`, `.claude-plugin/plugin.json`, `.mcp.json`, `rules/AGENTS.md`, `skills/`, `assets/logo.svg`) |
 | `chatgpt/` | **ChatGPT & OpenAI Codex** (Agent Plugins 1.0.0 bundle: `plugin.json`, `mcp.json`, `skills/tagmaps-mcp/`, `assets/*.svg`) |
 | `.claude-plugin/marketplace.json` | Claude Code Marketplace catalog (`./tagmaps`) |
 | `.agents/plugins/marketplace.json` | OpenAI Codex / Agent Plugins repository marketplace catalog (`./chatgpt`) |
 
 ## What You Can Do With Tagmaps
 
-- **Inspect your workspace & credits:** Check connected workspace identity, credit balance, held credits, and concurrent scan budget.
-- **Audit websites & Test Plans:** List monitored websites, create or update Privacy and Discovery Test Plans, and explore GDPR, CCPA/CPRA, and ePrivacy Test Definitions.
-- **Estimate before scanning:** Preview exact credit costs (`tagmaps_estimate_run`) before launching a real headless browser scan (`tagmaps_start_run`).
-- **Analyze verdicts & fix plans:** Review latest Execution Status and Privacy Verdicts (`pass`, `warning`, `fail`, `needs_review`), failing findings, prioritized remediation steps, and cookie, tag, and technology inventories.
-- **Inspect GTM Controller (read-only):** View connected Google Tag Manager containers, pre-publish gate runs, and publish audit logs.
+- **Scan for cookies, trackers & consent violations:** Run real headless browser scans to find non-essential cookies fired before consent, reject-all failures, consent withdrawal issues, and Global Privacy Control (GPC) gaps across GDPR, UK PECR, ePrivacy, and CCPA/CPRA.
+- **Get prioritized fix plans & inventories:** Review confirmed failing findings separately from warnings, get step-by-step remediation guidance, and export full cookie, tracking tag, and technology inventories.
+- **Preview costs before scanning:** Estimate exact credit costs (`tagmaps_estimate_run`) and check workspace concurrency before launching a scan (`tagmaps_start_run`).
+- **Audit Google Tag Manager changes (read-only):** Inspect connected GTM containers, pre-publish scan runs, and publish audit logs.
+- **Start with zero setup:** Connect `https://mcp.tagmaps.io/mcp` over OAuth 2.1 (including a free 7-day trial inside the sign-in flow) or query `https://mcp.tagmaps.io/mcp/public` for privacy testing docs with no account required.
 
 ## Security & Privacy
 

@@ -1,19 +1,18 @@
 ---
 name: tagmaps-cli
 description: >-
-  Use the @tagmaps/cli command-line tool (tagmaps) to manage saved Websites,
-  create and manage Test Plans, inspect Proxy Locations and Test Definitions
-  (including scan sequences and pass/fail criteria), estimate run credits,
-  start and monitor Tagmaps scans or privacy test runs, read latest Results,
-  rich Findings, Fix Plans, and Scan Inventories, evaluate CI policy gates,
-  inspect read-only GTM Controller state, and check workspace Credit and
-  concurrent-scan usage via the Tagmaps Customer API v1.
+  Scan websites for cookies, tracking tags, and GDPR/CCPA/ePrivacy consent
+  violations from the terminal or CI/CD, inspect findings and prioritized fix
+  plans, gate releases on privacy test verdicts, and inspect Google Tag Manager
+  (GTM) audits using the @tagmaps/cli (tagmaps) command-line tool.
 ---
 
 # Tagmaps CLI (`@tagmaps/cli`)
 
-Use `@tagmaps/cli` (`tagmaps`) whenever a user or automation task interacts with
-a Tagmaps workspace from a terminal, script, or CI pipeline. Requires Node.js 20+.
+Use `@tagmaps/cli` (`tagmaps`) whenever a user or automation task wants to scan
+a website for cookies, trackers, or consent violations, gate CI releases on
+privacy checks, or manage a Tagmaps workspace from a terminal or script.
+Requires Node.js 20+.
 
 ## Golden rules for agents
 

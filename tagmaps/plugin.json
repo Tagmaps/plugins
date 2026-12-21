@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tagmaps",
   "displayName": "Tagmaps",
-  "version": "0.2.5",
-  "description": "Automated website privacy testing, cookie and tag intelligence, prioritized fix plans, and read-only Google Tag Manager Controller inspection.",
+  "version": "0.2.6",
+  "description": "Scan websites for cookies, tracking tags, and GDPR/CCPA consent issues, get prioritized fix plans, and audit Google Tag Manager changes with Tagmaps.",
   "author": {
     "name": "Tagmaps Ltd",
     "url": "https://www.tagmaps.io"
@@ -13,19 +13,22 @@
   "logo": "assets/logo.svg",
   "keywords": [
     "tagmaps",
-    "privacy",
-    "compliance",
+    "cookie-scanner",
     "cookies",
+    "trackers",
     "consent",
     "gdpr",
     "ccpa",
+    "gpc",
+    "privacy",
+    "compliance",
     "gtm",
     "google-tag-manager",
     "mcp"
   ],
   "suggestedPrompts": [
-    "Show my Tagmaps workspace, remaining credits, and monitored websites.",
-    "Summarize the latest privacy verdict, failing findings, and fix plan for my monitored site.",
-    "List available GDPR Test Definitions and explain what Consent Reject Enforcement checks."
+    "Scan my website for cookies and trackers, or summarize the latest privacy findings and fix plan.",
+    "Check what GDPR and CCPA consent tests are available, including reject-all and GPC enforcement.",
+    "List my monitored websites, remaining scan credits, and recent Google Tag Manager publish audits."
   ]
 }

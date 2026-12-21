@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tagmaps",
-  "version": "0.2.5",
-  "description": "Automated website privacy testing, cookie and tag intelligence, and Google Tag Manager publish gating.",
+  "version": "0.2.6",
+  "description": "Scan websites for cookies, tracking tags, and GDPR/CCPA consent issues, get prioritized fix plans, and audit Google Tag Manager changes with Tagmaps.",
   "author": {
     "name": "Tagmaps Ltd",
     "email": "support@tagmaps.io",
@@ -25,24 +25,24 @@
     "com.openai": {
       "interface": {
         "displayName": "Tagmaps",
-        "shortDescription": "Privacy, cookie & GTM testing",
-        "longDescription": "Connect ChatGPT and Codex to your Tagmaps workspace to audit website privacy behavior, cookies, consent banners, Global Privacy Control (GPC), and Google Tag Manager (GTM) pre-publish gates.\n\nUse Tagmaps to inspect monitored websites and Test Plans, browse GDPR, CCPA/CPRA, and ePrivacy Test Definitions, check workspace credit balance and concurrent scan budgets, preview scan credit estimates before launching runs, review latest privacy verdicts, failing findings, prioritized remediation fix plans, and discovered cookie, tag, and technology inventories, and inspect read-only GTM Controller connections and publish audit logs.\n\nTagmaps only accesses websites, plans, and results within your authorized workspace. Automated verdicts evaluate browser-observable behavior under your configured Test Plans and are not formal legal advice. Starting a scan reserves workspace credits and requires confirmation; deleting a website or Test Plan requires an exact identifier and explicit confirmation.",
+        "shortDescription": "Cookie, GDPR & GTM scanner",
+        "longDescription": "Scan websites for cookies, third-party tracking tags, and consent banner violations (GDPR, UK PECR, ePrivacy, CCPA/CPRA, and Global Privacy Control), get prioritized fix plans, and audit Google Tag Manager (GTM) changes directly from ChatGPT and Codex.\n\nConnect your Tagmaps workspace to discover cookies, scripts, and marketing technologies, check whether sites drop non-essential cookies before consent or ignore reject-all and GPC signals, estimate scan credit costs before launching live browser scans, review failing findings and step-by-step remediation fix plans, and inspect read-only Google Tag Manager connections and publish audit logs.\n\nTagmaps only accesses websites, plans, and results within your authorized workspace. Automated verdicts evaluate browser-observable behavior under your configured Test Plans and are not formal legal advice. Starting a scan reserves workspace credits and requires confirmation; deleting a website or Test Plan requires an exact identifier and explicit confirmation.",
         "developerName": "Tagmaps Ltd",
         "category": "Security",
         "capabilities": [
-          "Website privacy compliance testing",
-          "Cookie, tag, and technology inventory",
+          "Cookie and tracking tag scanning",
+          "GDPR, UK PECR, and CCPA/GPC consent testing",
           "Prioritized remediation fix plans",
-          "Read-only GTM Controller inspection"
+          "Read-only Google Tag Manager publish audits"
         ],
         "websiteURL": "https://www.tagmaps.io",
         "supportURL": "https://www.tagmaps.io/contact",
         "privacyPolicyURL": "https://www.tagmaps.io/privacy",
         "termsOfServiceURL": "https://www.tagmaps.io/tos",
         "defaultPrompt": [
-          "Show my Tagmaps workspace, remaining credits, and monitored websites.",
-          "Summarize the latest privacy verdict, failing findings, and fix plan for my monitored site.",
-          "List available GDPR Test Definitions and explain what Consent Reject Enforcement checks."
+          "Check my latest website scan for cookies dropped before consent and give me a prioritized fix plan.",
+          "What GDPR and CCPA consent tests are available, including reject-all and GPC enforcement?",
+          "List my monitored websites, remaining scan credits, and recent Google Tag Manager publish audits."
         ],
         "brandColor": "#C85F28",
         "brandColorDark": "#ED8B53",

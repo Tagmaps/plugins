@@ -1,21 +1,21 @@
 ---
 name: tagmaps-mcp
 description: >-
-  Use the Tagmaps MCP server (Hosted Remote MCP at https://mcp.tagmaps.io/mcp
-  or local stdio @tagmaps/mcp) to explain Tagmaps, search docs.tagmaps.io,
-  inspect workspaces, credits, and concurrent-scan budgets, manage saved
-  Websites and Test Plans, inspect Test Definitions (including scan sequences
-  and pass/fail criteria), estimate credit costs, start privacy test runs, read
-  latest results, rich findings, remediation fix plans, and discovered cookie/
-  tag/technology inventories, and inspect Google Tag Manager (GTM) Controller
-  status.
+  Scan websites for cookies, third-party tracking tags, and consent banner
+  violations (GDPR, UK PECR, ePrivacy, CCPA/CPRA, Global Privacy Control),
+  get prioritized remediation fix plans, review website privacy test results,
+  and audit Google Tag Manager (GTM) publish changes using the Tagmaps MCP
+  server. Also answers privacy testing and Tagmaps product/docs questions
+  without authentication.
 ---
 
 # Tagmaps MCP (`@tagmaps/mcp` & Hosted Remote MCP)
 
-Use the Tagmaps MCP tools whenever a user asks about website privacy testing,
-cookies, consent banners, Global Privacy Control (GPC), third-party tracking
-tags, Google Tag Manager (GTM) pre-publish gating, or their Tagmaps workspace.
+Use the Tagmaps MCP tools whenever a user wants to scan a website for cookies
+or trackers, check whether a site drops cookies before consent, test a consent
+banner against GDPR, UK PECR, ePrivacy, CCPA/CPRA, or Global Privacy Control
+(GPC), get a remediation fix plan for privacy findings, audit Google Tag
+Manager (GTM) pre-publish changes, or manage their Tagmaps workspace.
 
 ## Connection options
 

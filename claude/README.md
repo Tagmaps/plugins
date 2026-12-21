@@ -1,11 +1,11 @@
 # Tagmaps Plugin for Claude
 
-Connect Claude to your **Tagmaps** workspace for automated website privacy testing, cookie and technology inventories, prioritized remediation fix plans, and read-only Google Tag Manager (GTM) Controller audits.
+Scan websites for cookies, third-party tracking tags, and consent banner violations (GDPR, UK PECR, ePrivacy, CCPA/CPRA, and Global Privacy Control), get prioritized fix plans, and audit Google Tag Manager (GTM) changes directly in Claude via **Tagmaps**.
 
 ## What This Plugin Includes
 
-- **Hosted Remote MCP Server (`https://mcp.tagmaps.io/mcp`):** Connects over Streamable HTTP with OAuth 2.1 (PKCE + Dynamic Client Registration). Sign in with your Tagmaps account and select your authorized workspace during connection.
-- **`tagmaps-mcp` Skill:** Guides Claude through inspecting workspace identity and credit usage, listing monitored websites and Test Plans, explaining GDPR, CCPA/CPRA, and ePrivacy Test Definitions, estimating scan credit costs before launching runs, reading latest verdicts, findings, fix plans, and cookie/technology inventories, and inspecting read-only GTM Controller connections and publish audits.
+- **Hosted Remote MCP Server (`https://mcp.tagmaps.io/mcp`):** Connects over Streamable HTTP with OAuth 2.1 (PKCE + Dynamic Client Registration). Sign in with your Tagmaps account (or start a free 7-day trial during sign-in) and select your authorized workspace during connection.
+- **`tagmaps-mcp` Skill:** Guides Claude to scan websites for cookies and trackers, test consent banners against GDPR, UK PECR, ePrivacy, and CCPA/GPC rules, read findings and prioritized fix plans, estimate scan credit costs before launching runs, and audit read-only Google Tag Manager (GTM) changes.
 
 ## What This Server's Tools Can Do on Your Behalf
 
@@ -18,11 +18,11 @@ Connect Claude to your **Tagmaps** workspace for automated website privacy testi
 
 ## Example Prompts
 
-- `"Show my Tagmaps workspace, remaining credits, and monitored websites."`
-- `"Summarize the latest privacy verdict, failing findings, and fix plan for my monitored website."`
-- `"List available GDPR Test Definitions and explain what Consent Reject Enforcement checks."`
-- `"Estimate how many credits it will cost to run my assigned Test Plan without starting it."`
-- `"List my connected GTM Controller containers and show the latest publish audit logs."`
+- `"Check if my website drops cookies or tracking tags before consent, and give me a prioritized fix plan."`
+- `"List all cookies, tracking tags, and technologies discovered in my latest website scan."`
+- `"What GDPR and CCPA consent tests are available, including reject-all and Global Privacy Control (GPC) checks?"`
+- `"Estimate how many credits it will cost to run a privacy scan on my website without starting it."`
+- `"Show my connected Google Tag Manager containers and recent pre-publish audit logs."`
 
 ## Documentation & Support
 

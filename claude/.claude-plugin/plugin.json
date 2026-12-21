@@ -1,8 +1,8 @@
 {
   "name": "tagmaps",
   "displayName": "Tagmaps",
-  "version": "0.2.5",
-  "description": "Automated website privacy testing, cookie and technology inventories, prioritized fix plans, and read-only GTM Controller audits.",
+  "version": "0.2.6",
+  "description": "Scan websites for cookies, tracking tags, and GDPR/CCPA consent issues, get prioritized fix plans, and audit Google Tag Manager changes with Tagmaps.",
   "author": {
     "name": "Tagmaps Ltd",
     "url": "https://www.tagmaps.io"

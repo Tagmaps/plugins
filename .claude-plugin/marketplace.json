@@ -5,15 +5,15 @@
     "url": "https://www.tagmaps.io"
   },
   "metadata": {
-    "description": "Official Tagmaps plugins for privacy compliance testing, cookie and tag intelligence, and GTM Controller workflows.",
-    "version": "0.2.5"
+    "description": "Scan websites for cookies, tracking tags, and GDPR/CCPA consent issues, get prioritized fix plans, and audit Google Tag Manager changes with Tagmaps.",
+    "version": "0.2.6"
   },
   "plugins": [
     {
       "name": "tagmaps",
       "source": "./tagmaps",
-      "description": "Privacy compliance testing, tag and cookie intelligence, and GTM Controller workflows via the hosted Tagmaps MCP server and CLI.",
-      "version": "0.2.5",
+      "description": "Scan websites for cookies, tracking tags, and GDPR/CCPA consent issues, get prioritized fix plans, and audit Google Tag Manager changes with Tagmaps.",
+      "version": "0.2.6",
       "author": {
         "name": "Tagmaps Ltd",
         "url": "https://www.tagmaps.io"

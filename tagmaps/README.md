@@ -1,12 +1,12 @@
 # Tagmaps Plugin
 
-Connect Claude, Claude Code, and Google Antigravity to **Tagmaps** for automated website privacy testing, cookie and technology inventories, prioritized remediation fix plans, and read-only Google Tag Manager (GTM) Controller audits.
+Scan websites for cookies, third-party tracking tags, and consent banner violations (GDPR, UK PECR, ePrivacy, CCPA/CPRA, and Global Privacy Control), get prioritized fix plans, and audit Google Tag Manager (GTM) changes directly from Claude, Claude Code, and Google Antigravity via **Tagmaps**.
 
 ## What This Plugin Includes
 
-- **Hosted Remote MCP Server (`https://mcp.tagmaps.io/mcp`):** Connects over Streamable HTTP with OAuth 2.1 (PKCE + Dynamic Client Registration). Sign in with your Tagmaps account and select your authorized workspace — no manual API key pasting required.
-- **`tagmaps-mcp` Skill:** Guides AI assistants through inspecting workspace identity and credit usage, listing monitored websites and Test Plans, explaining GDPR/CCPA/ePrivacy Test Definitions, estimating scan credit costs before launching runs, reading latest verdicts, findings, fix plans, and cookie/technology inventories, and inspecting read-only GTM Controller connections and publish audits.
-- **`tagmaps-cli` Skill:** Guides terminal and CI/CD automation using `@tagmaps/cli` (`tagmaps`), including structured `--output json --non-interactive` usage, idempotent run launches, and `tagmaps gate` release policy checks.
+- **Hosted Remote MCP Server (`https://mcp.tagmaps.io/mcp`):** Connects over Streamable HTTP with OAuth 2.1 (PKCE + Dynamic Client Registration). Sign in with your Tagmaps account (or start a free 7-day trial during sign-in) and select your authorized workspace — no manual API key pasting required.
+- **`tagmaps-mcp` Skill:** Guides AI assistants to scan websites for cookies and trackers, test consent banners against GDPR, UK PECR, ePrivacy, and CCPA/GPC rules, read findings and prioritized fix plans, estimate scan credit costs before launching runs, and audit read-only Google Tag Manager (GTM) changes.
+- **`tagmaps-cli` Skill:** Guides terminal and CI/CD privacy scanning using `@tagmaps/cli` (`tagmaps`), including structured `--output json --non-interactive` usage, idempotent run launches, and `tagmaps gate` release policy checks.
 - **Agent Safety Rules (`rules/AGENTS.md`):** Enforces credit estimation before starting runs, clear separation of Execution Status from Privacy Verdict, exact-match confirmation for destructive deletions, and strict secret hygiene.
 
 ## What This Server's Tools Can Do on Your Behalf
@@ -20,11 +20,11 @@ Connect Claude, Claude Code, and Google Antigravity to **Tagmaps** for automated
 
 ## Example Prompts
 
-- `"Show my Tagmaps workspace, remaining credits, and monitored websites."`
-- `"Summarize the latest privacy verdict, failing findings, and fix plan for example.com."`
-- `"List available GDPR Test Definitions and explain what Consent Reject Enforcement checks."`
-- `"Estimate how many credits it will cost to run my assigned Test Plan on example.com before starting it."`
-- `"List my connected GTM Controller containers and show the latest publish audit logs."`
+- `"Check if example.com drops cookies or tracking tags before consent, and give me a prioritized fix plan."`
+- `"List all cookies, tracking tags, and technologies discovered in the latest scan of example.com."`
+- `"What GDPR and CCPA consent tests can I run, including reject-all and Global Privacy Control (GPC) checks?"`
+- `"Estimate how many credits it will cost to run a privacy scan on example.com before starting it."`
+- `"Show my connected Google Tag Manager containers and recent pre-publish audit logs."`
 
 ## Documentation & Support
 

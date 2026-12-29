@@ -1,6 +1,6 @@
 # Tagmaps AI Platform Plugins
 
-Scan websites for cookies, third-party tracking tags, and consent banner violations (GDPR, UK PECR, ePrivacy, CCPA/CPRA, and Global Privacy Control), get prioritized fix plans, and audit Google Tag Manager (GTM) changes directly from your AI assistant or coding agent using **Tagmaps** (`https://mcp.tagmaps.io/mcp`).
+Find hidden cookies, broken consent banners, and risky tracking tags before regulators or customers do. **Tagmaps** (`https://mcp.tagmaps.io/mcp`) brings real-browser cookie and tracker scanning, GDPR/UK PECR/CCPA consent checks, Google Tag Manager testing, and clear guidance on how to fix compliance issues directly into your AI assistant or coding agent.
 
 ## Hosted MCP Endpoints
 
@@ -27,7 +27,7 @@ codex plugin marketplace list
 ```
 
 ### ChatGPT
-Connect **Tagmaps** from the ChatGPT Plugin Directory (or add `https://mcp.tagmaps.io/mcp` as a custom MCP server with OAuth).
+Install the official plugin directly: [**Connect Tagmaps in ChatGPT**](https://chatgpt.com/plugins/plugin_asdk_app_6b23a7f5f17881919a8c5feea4dfd4d6) (or add `https://mcp.tagmaps.io/mcp` as a custom MCP server with OAuth).
 
 ### Google Antigravity
 Install **Tagmaps** from the Antigravity Marketplace (`tagmaps/`).

@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tagmaps",
   "version": "0.2.6",
-  "description": "Scan websites for cookies, tracking tags, and GDPR/CCPA consent issues, get prioritized fix plans, and audit Google Tag Manager changes with Tagmaps.",
+  "description": "Cookie and tracker scanning, GDPR/CCPA consent checks, Google Tag Manager testing, and guidance on how to fix compliance issues with Tagmaps.",
   "author": {
     "name": "Tagmaps Ltd",
     "email": "support@tagmaps.io",
@@ -25,24 +25,24 @@
     "com.openai": {
       "interface": {
         "displayName": "Tagmaps",
-        "shortDescription": "Cookie, GDPR & GTM scanner",
-        "longDescription": "Scan websites for cookies, third-party tracking tags, and consent banner violations (GDPR, UK PECR, ePrivacy, CCPA/CPRA, and Global Privacy Control), get prioritized fix plans, and audit Google Tag Manager (GTM) changes directly from ChatGPT and Codex.\n\nConnect your Tagmaps workspace to discover cookies, scripts, and marketing technologies, check whether sites drop non-essential cookies before consent or ignore reject-all and GPC signals, estimate scan credit costs before launching live browser scans, review failing findings and step-by-step remediation fix plans, and inspect read-only Google Tag Manager connections and publish audit logs.\n\nTagmaps only accesses websites, plans, and results within your authorized workspace. Automated verdicts evaluate browser-observable behavior under your configured Test Plans and are not formal legal advice. Starting a scan reserves workspace credits and requires confirmation; deleting a website or Test Plan requires an exact identifier and explicit confirmation.",
+        "shortDescription": "Web scanner & privacy testing",
+        "longDescription": "Find hidden cookies, broken consent banners, and risky tracking tags before regulators or customers do. Tagmaps brings real-browser cookie and tracker scanning, Google Tag Manager testing, and clear guidance on how to fix compliance issues directly into ChatGPT and Codex.\n\nConnect your Tagmaps workspace to uncover every cookie, script, and marketing tag running on your site, verify that your site blocks non-essential trackers before consent and honors reject-all and GPC signals across GDPR, UK PECR, ePrivacy, and CCPA/CPRA, and turn failing findings into a prioritized fix plan. You can also preview scan credit costs before running live scans and review read-only Google Tag Manager test runs and publish audit logs.\n\nTagmaps only accesses websites, plans, and results inside your authorized workspace. Automated results evaluate browser-observable behavior under your configured tests and are not formal legal advice. Starting a scan reserves workspace credits and requires confirmation; deleting a website or plan requires an exact identifier and explicit confirmation.",
         "developerName": "Tagmaps Ltd",
         "category": "Security",
         "capabilities": [
-          "Cookie and tracking tag scanning",
-          "GDPR, UK PECR, and CCPA/GPC consent testing",
-          "Prioritized remediation fix plans",
-          "Read-only Google Tag Manager publish audits"
+          "Cookie and tracker scanning",
+          "GDPR, UK PECR & CCPA consent testing",
+          "Google Tag Manager testing",
+          "Guidance on how to fix compliance issues"
         ],
         "websiteURL": "https://www.tagmaps.io",
         "supportURL": "https://www.tagmaps.io/contact",
         "privacyPolicyURL": "https://www.tagmaps.io/privacy",
         "termsOfServiceURL": "https://www.tagmaps.io/tos",
         "defaultPrompt": [
-          "Check my latest website scan for cookies dropped before consent and give me a prioritized fix plan.",
-          "What GDPR and CCPA consent tests are available, including reject-all and GPC enforcement?",
-          "List my monitored websites, remaining scan credits, and recent Google Tag Manager publish audits."
+          "Scan my website for cookies and trackers, and show me how to fix any compliance issues.",
+          "What GDPR and CCPA tests can I run for consent banners, reject-all, and GPC?",
+          "Show my monitored websites, remaining scan credits, and recent Google Tag Manager tests."
         ],
         "brandColor": "#C85F28",
         "brandColorDark": "#ED8B53",
@@ -104,7 +104,7 @@
         "commerce_description": "Tagmaps does not sell products or process payments inside ChatGPT or Codex. Users connect an authorized Tagmaps workspace via OAuth 2.1."
       },
       "publication": {
-        "release_notes": "Connects ChatGPT and Codex to Tagmaps over OAuth 2.1 Streamable HTTP MCP for automated website privacy testing, findings and remediation fix-plan analysis, cookie and technology inventory, Test Definition inspection, and read-only GTM Controller audits."
+        "release_notes": "Updated listing copy, capabilities, and starter prompts focused on cookie and tracker scanning, Google Tag Manager testing, and clear guidance on fixing privacy compliance issues."
       }
     }
   }

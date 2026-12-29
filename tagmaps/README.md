@@ -1,6 +1,6 @@
 # Tagmaps Plugin
 
-Scan websites for cookies, third-party tracking tags, and consent banner violations (GDPR, UK PECR, ePrivacy, CCPA/CPRA, and Global Privacy Control), get prioritized fix plans, and audit Google Tag Manager (GTM) changes directly from Claude, Claude Code, and Google Antigravity via **Tagmaps**.
+Find hidden cookies, broken consent banners, and risky tracking tags before regulators or customers do. **Tagmaps** brings real-browser cookie and tracker scanning, Google Tag Manager testing, and clear guidance on how to fix compliance issues directly into Claude, Claude Code, and Google Antigravity.
 
 ## What This Plugin Includes
 
@@ -20,11 +20,11 @@ Scan websites for cookies, third-party tracking tags, and consent banner violati
 
 ## Example Prompts
 
-- `"Check if example.com drops cookies or tracking tags before consent, and give me a prioritized fix plan."`
+- `"Scan example.com for cookies and trackers, and show me how to fix any compliance issues."`
 - `"List all cookies, tracking tags, and technologies discovered in the latest scan of example.com."`
-- `"What GDPR and CCPA consent tests can I run, including reject-all and Global Privacy Control (GPC) checks?"`
+- `"What GDPR and CCPA tests can I run for consent banners, reject-all, and Global Privacy Control (GPC)?"`
 - `"Estimate how many credits it will cost to run a privacy scan on example.com before starting it."`
-- `"Show my connected Google Tag Manager containers and recent pre-publish audit logs."`
+- `"Show my monitored websites, remaining scan credits, and recent Google Tag Manager tests."`
 
 ## Documentation & Support
 

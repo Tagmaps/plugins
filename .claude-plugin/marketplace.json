@@ -5,14 +5,14 @@
     "url": "https://www.tagmaps.io"
   },
   "metadata": {
-    "description": "Scan websites for cookies, tracking tags, and GDPR/CCPA consent issues, get prioritized fix plans, and audit Google Tag Manager changes with Tagmaps.",
+    "description": "Cookie and tracker scanning, GDPR/CCPA consent checks, Google Tag Manager testing, and guidance on how to fix compliance issues with Tagmaps.",
     "version": "0.2.6"
   },
   "plugins": [
     {
       "name": "tagmaps",
       "source": "./tagmaps",
-      "description": "Scan websites for cookies, tracking tags, and GDPR/CCPA consent issues, get prioritized fix plans, and audit Google Tag Manager changes with Tagmaps.",
+      "description": "Cookie and tracker scanning, GDPR/CCPA consent checks, Google Tag Manager testing, and guidance on how to fix compliance issues with Tagmaps.",
       "version": "0.2.6",
       "author": {
         "name": "Tagmaps Ltd",

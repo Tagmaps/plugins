@@ -4,8 +4,8 @@ Find hidden cookies, broken consent banners, and risky tracking tags before regu
 
 ## What This Plugin Includes
 
-- **Hosted Remote MCP Server (`https://mcp.tagmaps.io/mcp`):** Connects over Streamable HTTP with OAuth 2.1 (PKCE + Dynamic Client Registration). Sign in with your Tagmaps account (or start a free 7-day trial during sign-in) and select your authorized workspace during connection.
-- **`tagmaps-mcp` Skill:** Guides Claude to scan websites for cookies and trackers, test consent banners against GDPR, UK PECR, ePrivacy, and CCPA/GPC rules, read findings and prioritized fix plans, estimate scan credit costs before launching runs, and audit read-only Google Tag Manager (GTM) changes.
+- **Tagmaps Remote MCP Server:** Uses the declared Tagmaps MCP server over Streamable HTTP with OAuth 2.1 (PKCE + Dynamic Client Registration). Sign in with your Tagmaps account and select your authorized workspace during authorization.
+- **`tagmaps-mcp` Skill:** Guides Claude through real-browser cookie and tracker scanning, GDPR, UK PECR, ePrivacy, and CCPA/GPC consent banner testing, Google Tag Manager testing and publish audits, credit estimation before launching scans, and clear guidance on how to fix compliance issues.
 
 ## What This Server's Tools Can Do on Your Behalf
 

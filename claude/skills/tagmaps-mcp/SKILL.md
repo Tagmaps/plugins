@@ -1,35 +1,25 @@
 ---
 name: tagmaps-mcp
 description: >-
-  Scan websites for cookies, third-party tracking tags, and consent banner
-  violations (GDPR, UK PECR, ePrivacy, CCPA/CPRA, Global Privacy Control),
-  get prioritized remediation fix plans, review website privacy test results,
-  and audit Google Tag Manager (GTM) publish changes using the Tagmaps MCP
-  server. Also answers privacy testing and Tagmaps product/docs questions
-  without authentication.
+  Cookie and tracker scanning, GDPR/UK PECR/CCPA consent checks, Google Tag
+  Manager testing, and guidance on how to fix compliance issues using the
+  Tagmaps MCP server. Find hidden cookies, broken consent banners, and risky
+  tracking tags, review prioritized fix plans, and audit read-only Google Tag
+  Manager changes.
 ---
 
-# Tagmaps MCP (`@tagmaps/mcp` & Hosted Remote MCP)
+# Tagmaps MCP
 
-Use the Tagmaps MCP tools whenever a user wants to scan a website for cookies
-or trackers, check whether a site drops cookies before consent, test a consent
-banner against GDPR, UK PECR, ePrivacy, CCPA/CPRA, or Global Privacy Control
-(GPC), get a remediation fix plan for privacy findings, audit Google Tag
-Manager (GTM) pre-publish changes, or manage their Tagmaps workspace.
-
-## Connection options
-
-- **Hosted Remote MCP (recommended for Claude, ChatGPT, Perplexity, Grok, Antigravity):**
-  - Authenticated workspace + docs: `https://mcp.tagmaps.io/mcp` (OAuth 2.1 browser sign-in with PKCE; sign in or create a Tagmaps account during authorization).
-  - Public zero-auth product knowledge & docs only: `https://mcp.tagmaps.io/mcp/public`.
-- **Local stdio MCP (`@tagmaps/mcp`):**
-  - Run via `npx -y @tagmaps/mcp` (see `https://docs.tagmaps.io/api-and-cli/mcp/` for local authentication setup).
+Use the Tagmaps MCP tools whenever a user wants cookie and tracker scanning,
+GDPR, UK PECR, ePrivacy, or CCPA/GPC consent banner testing, Google Tag
+Manager testing or publish audits, clear guidance on how to fix compliance
+issues, or help managing their Tagmaps workspace.
 
 ## Golden rules for agents
 
 1. **Answer product & onboarding questions with zero auth.**
    - Use `tagmaps_about`, `tagmaps_get_started`, `tagmaps_search_docs`, and `tagmaps_read_doc` immediately — they work even before the user signs in.
-   - If a workspace tool returns `UNAUTHENTICATED`, share the clear onboarding steps from `tagmaps_get_started` (connecting `https://mcp.tagmaps.io/mcp` via browser OAuth).
+   - If a workspace tool returns `UNAUTHENTICATED`, ask the user to sign in and authorize their Tagmaps workspace in their connected Tagmaps integration, or share the overview from `tagmaps_get_started`.
 2. **Start workspace sessions by checking identity and budget when needed.**
    - `tagmaps_whoami` returns the bound workspace name (`tenantName`), `tenantId`, environment, and exact granted scopes.
    - `tagmaps_get_usage` returns plan/subscription status, available/held/consumed credits, AND live concurrent-scan usage (`activeScans` / `maxConcurrentScans` active, `queuedScans` queued).
@@ -78,4 +68,4 @@ Manager (GTM) pre-publish changes, or manage their Tagmaps workspace.
   - `verdict` (`pass`, `warning`, `fail`, `needs_review`, `not_applicable`, or `null`) is the evaluated privacy outcome. Incomplete, failed, cancelled, or standalone Discovery runs always have `verdict: null`.
 - **Findings ≠ automatic violations:** Distinguish confirmed `FAIL` items from `WARNING` (e.g. non-essential infrastructure tools or possible 1×1 pixels that block auto-publish) and `NEEDS_REVIEW` (items requiring human review). Repeated occurrences are supporting evidence, not separate failures.
 - **Not legal advice:** Frame verdicts and Fix Plans as automated browser-observable evidence under the configured Test Plan, not formal legal opinions.
-- **Rate limits:** Authenticated `/mcp` allows 50 req/s steady (100 burst); `/mcp/public` allows 10 req/s (20 burst). Wait briefly and retry safe reads if HTTP `429` occurs.
+- **Rate limits:** The Tagmaps MCP server allows 50 req/s steady (100 burst). Wait briefly and retry safe reads if HTTP `429` occurs.

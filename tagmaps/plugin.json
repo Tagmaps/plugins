@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tagmaps",
   "displayName": "Tagmaps",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "Cookie and tracker scanning, GDPR/CCPA consent checks, Google Tag Manager testing, and guidance on how to fix compliance issues with Tagmaps.",
   "author": {
     "name": "Tagmaps Ltd",

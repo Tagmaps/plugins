@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Cookie and tracker scanning, GDPR/CCPA consent checks, Google Tag Manager testing, and guidance on how to fix compliance issues with Tagmaps.",
-    "version": "0.2.6"
+    "version": "0.2.7"
   },
   "plugins": [
     {
       "name": "tagmaps",
       "source": "./tagmaps",
       "description": "Cookie and tracker scanning, GDPR/CCPA consent checks, Google Tag Manager testing, and guidance on how to fix compliance issues with Tagmaps.",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "author": {
         "name": "Tagmaps Ltd",
         "url": "https://www.tagmaps.io"
